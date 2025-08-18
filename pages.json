@@ -1,0 +1,19 @@
+{
+	"pages": [
+		{
+		    "path" : "pages/index/index",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "答题模板(仿驾考宝典)",
+		        "enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#42b983"
+		    }
+		}
+    ],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "UNIAPP 源码分享-河浪",
+		"navigationBarBackgroundColor": "#42b983",
+		"backgroundColor": "#f3f3f3"
+	}
+}
